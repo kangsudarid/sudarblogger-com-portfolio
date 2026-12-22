@@ -1,6 +1,6 @@
 import wife from '../assets/photos/bromo1.jpg';
 import batman from '../assets/photos/penanggungan.jpg';
-import padel from '../assets/photos/skykand.jpg';
+import padel from '../assets/photos/skyland.jpg';
 import training from '../assets/photos/training.jpg';
 
 export const gallery = [
