@@ -1,13 +1,13 @@
 import wife from '../assets/photos/bromo1.jpg';
 import batman from '../assets/photos/penanggungan.jpg';
 import padel from '../assets/photos/skyland.jpg';
-import training from '../assets/photos/training.jpg';
+import training from '../assets/photos/shterate.jpg';
 
 export const gallery = [
   {
     image: wife,
     alt: 'Irfan and his wife together at a celebration',
-    caption: 'Travel adalah Hobi saya',
+    caption: 'Pertama kali ke Bromo',
   },
   {
     image: batman,
@@ -18,6 +18,6 @@ export const gallery = [
   {
     image: training,
     alt: 'Irfan helping a participant during design training',
-    caption: 'Giving design trainings to orgs',
+    caption: 'PSHT Adalah Organisasi ku sekrang',
   },
 ];
